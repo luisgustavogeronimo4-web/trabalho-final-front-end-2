@@ -1,4 +1,3 @@
-/* ===== Estilos da Rota 1 (listagem) ===== */
 
 * {
   margin: 0;
@@ -11,7 +10,9 @@ body {
   background-color: #0f1419;
   color: #e8edf2;
   line-height: 1.5;
+
   /* Faz o rodapé ficar sempre no fim da tela */
+
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -22,6 +23,7 @@ a {
 }
 
 /* Cabeçalho */
+
 .topo {
   background: linear-gradient(160deg, #0b2a2f, #0f1419);
   border-bottom: 1px solid #2c3a47;
@@ -42,6 +44,7 @@ a {
 }
 
 /* Conteúdo principal */
+
 .principal {
   flex: 1;
   width: 100%;
@@ -51,6 +54,7 @@ a {
 }
 
 /* Busca */
+
 .busca {
   margin-bottom: 35px;
 }
@@ -91,6 +95,7 @@ a {
 }
 
 /* Botões */
+
 .botao {
   display: inline-block;
   padding: 11px 18px;
@@ -120,6 +125,7 @@ a {
 }
 
 /* Mensagens (carregando, erro...) */
+
 .mensagem {
   color: #9aa7b4;
   margin-bottom: 20px;
@@ -131,6 +137,7 @@ a {
 }
 
 /* Grade de cards */
+
 .grade {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
@@ -187,6 +194,7 @@ a {
 }
 
 /* Selo de status: a cor muda conforme a classe (Alive, Dead ou unknown) */
+
 .selo {
   font-size: 14px;
   font-weight: 500;
@@ -205,6 +213,7 @@ a {
 }
 
 /* Paginação */
+
 .paginacao {
   display: flex;
   justify-content: center;
@@ -228,7 +237,8 @@ a {
   font-size: 14px;
 }
 
-/* Telas pequenas (celular) */
+/* (celular) */
+
 @media (max-width: 600px) {
   .topo__titulo {
     font-size: 38px;
