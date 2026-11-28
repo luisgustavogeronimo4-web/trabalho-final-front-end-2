@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Multiverso — Personagens de Rick and Morty</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="topo">
+    <h1 class="topo__titulo">Multiverso</h1>
+    <p class="topo__subtitulo">Catálogo de personagens de Rick and Morty</p>
+  </header>
+
+  <main class="principal">
+
+    <section class="busca">
+      <h2 class="busca__titulo">Filtrar personagens</h2>
+
+      <!-- Ao enviar, o formulario recarrega a pagina com os filtros na URL -->
+
+      <form id="formBusca" class="busca__form" action="index.html" method="get">
+        <label for="campoBusca" class="busca__rotulo">Nome</label>
+        <input type="search" id="campoBusca" name="name" class="busca__campo" placeholder="Ex.: Rick, Morty, Summer">
+
+        <label for="filtroStatus" class="busca__rotulo">Status</label>
+        <select id="filtroStatus" name="status" class="busca__select">
+          <option value="">Todos</option>
+          <option value="alive">Vivo</option>
+          <option value="dead">Morto</option>
+          <option value="unknown">Desconhecido</option>
+        </select>
+
+        <button type="submit" class="botao">Buscar</button>
+        <a href="index.html" class="botao botao--secundario">Limpar</a>
+      </form>
+    </section>
+
+    <section class="lista">
+      <h2 class="lista__titulo">Personagens</h2>
+
+      <p id="mensagem" class="mensagem">Carregando personagens...</p>
+
+      <!-- Os cards é criado dinamicamente pelo script.js -->
+      <section id="listaPersonagens" class="grade"></section>
+
+      <!-- Os links de paginação também são criados pelo script.js -->
+      <nav id="paginacao" class="paginacao"></nav>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p>Dados fornecidos pela <a href="https://rickandmortyapi.com/documentation" target="_blank">The Rick and Morty API</a>.</p>
+    <p>Trabalho Final -- Front-End II — Unilavras</p>
+  </footer>
+
+</body>
+</html>

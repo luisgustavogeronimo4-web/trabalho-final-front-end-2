@@ -1,0 +1,236 @@
+/* ===== Estilos da Rota 1 (listagem) ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background-color: #0f1419;
+  color: #e8edf2;
+  line-height: 1.5;
+  /* Faz o rodapé ficar sempre no fim da tela */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: #97ce4c;
+}
+
+/* Cabeçalho */
+.topo {
+  background: linear-gradient(160deg, #0b2a2f, #0f1419);
+  border-bottom: 1px solid #2c3a47;
+  padding: 45px 20px 35px;
+  text-align: center;
+}
+
+.topo__titulo {
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 52px;
+  color: #97ce4c;
+  text-shadow: 0 0 24px rgba(151, 206, 76, 0.45);
+}
+
+.topo__subtitulo {
+  margin-top: 6px;
+  color: #9aa7b4;
+}
+
+/* Conteúdo principal */
+.principal {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Busca */
+.busca {
+  margin-bottom: 35px;
+}
+
+.busca__titulo,
+.lista__titulo {
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.busca__form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.busca__rotulo {
+  font-weight: 600;
+  color: #9aa7b4;
+}
+
+.busca__campo,
+.busca__select {
+  padding: 12px 15px;
+  border: 1px solid #2c3a47;
+  border-radius: 10px;
+  background-color: #1a222b;
+  color: #e8edf2;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.busca__campo {
+  flex: 1;
+  min-width: 200px;
+}
+
+/* Botões */
+.botao {
+  display: inline-block;
+  padding: 11px 18px;
+  border: 1px solid #97ce4c;
+  border-radius: 10px;
+  background-color: #97ce4c;
+  color: #0f1419;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background-color: #7bb032;
+}
+
+.botao--secundario {
+  background-color: transparent;
+  color: #97ce4c;
+}
+
+.botao--secundario:hover {
+  background-color: #97ce4c;
+  color: #0f1419;
+}
+
+/* Mensagens (carregando, erro...) */
+.mensagem {
+  color: #9aa7b4;
+  margin-bottom: 20px;
+}
+
+.mensagem--erro {
+  color: #ff6b6b;
+  font-weight: 600;
+}
+
+/* Grade de cards */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: #1a222b;
+  border: 1px solid #2c3a47;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.card:hover {
+  border-color: #97ce4c;
+}
+
+.card__figura {
+  background-color: #232e39;
+}
+
+.card__imagem {
+  display: block;
+  width: 100%;
+}
+
+.card__corpo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  padding: 16px 18px 20px;
+}
+
+.card__nome {
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 19px;
+  line-height: 1.25;
+}
+
+.card__local {
+  color: #9aa7b4;
+  font-size: 14px;
+}
+
+.card__botao {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+/* Selo de status: a cor muda conforme a classe (Alive, Dead ou unknown) */
+.selo {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.selo--Alive {
+  color: #55cc44;
+}
+
+.selo--Dead {
+  color: #ff6b6b;
+}
+
+.selo--unknown {
+  color: #9aa7b4;
+}
+
+/* Paginação */
+.paginacao {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.paginacao__indicador {
+  color: #9aa7b4;
+  font-weight: 600;
+}
+
+/* Rodapé */
+.rodape {
+  background-color: #0a0e12;
+  border-top: 1px solid #2c3a47;
+  color: #9aa7b4;
+  text-align: center;
+  padding: 25px 20px;
+  font-size: 14px;
+}
+
+/* Telas pequenas (celular) */
+@media (max-width: 600px) {
+  .topo__titulo {
+    font-size: 38px;
+  }
+}

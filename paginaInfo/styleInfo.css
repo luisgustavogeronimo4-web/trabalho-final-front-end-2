@@ -1,0 +1,188 @@
+/* ===== Estilos da Rota 2 (detalhes) ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background-color: #0f1419;
+  color: #e8edf2;
+  line-height: 1.5;
+  /* Faz o rodapé ficar sempre no fim da tela */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: #97ce4c;
+}
+
+/* Cabeçalho */
+.topo {
+  background: linear-gradient(160deg, #0b2a2f, #0f1419);
+  border-bottom: 1px solid #2c3a47;
+  padding: 16px 20px;
+}
+
+.topo__nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.topo__marca {
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #97ce4c;
+  text-shadow: 0 0 18px rgba(151, 206, 76, 0.45);
+}
+
+/* Botões */
+.botao {
+  display: inline-block;
+  padding: 11px 18px;
+  border: 1px solid #97ce4c;
+  border-radius: 10px;
+  background-color: #97ce4c;
+  color: #0f1419;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.botao--secundario {
+  background-color: transparent;
+  color: #97ce4c;
+}
+
+.botao--secundario:hover {
+  background-color: #97ce4c;
+  color: #0f1419;
+}
+
+/* Conteúdo principal */
+.principal {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Mensagens (carregando, erro...) */
+.mensagem {
+  color: #9aa7b4;
+  margin-bottom: 20px;
+}
+
+.mensagem--erro {
+  color: #ff6b6b;
+  font-weight: 600;
+}
+
+/* Layout dos detalhes: imagem à esquerda, informações à direita */
+.detalhes {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.detalhes__imagem {
+  display: block;
+  width: 100%;
+  border: 3px solid #97ce4c;
+  border-radius: 12px;
+  box-shadow: 0 0 40px rgba(151, 206, 76, 0.25);
+}
+
+.detalhes__nome {
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 42px;
+  line-height: 1.1;
+}
+
+/* Selo de status */
+.selo {
+  font-weight: 500;
+}
+
+.selo--grande {
+  margin-top: 8px;
+  margin-bottom: 25px;
+  font-size: 18px;
+}
+
+.selo--Alive {
+  color: #55cc44;
+}
+
+.selo--Dead {
+  color: #ff6b6b;
+}
+
+.selo--unknown {
+  color: #9aa7b4;
+}
+
+/* Ficha com os dados */
+.ficha {
+  background-color: #1a222b;
+  border: 1px solid #2c3a47;
+  border-radius: 12px;
+}
+
+.ficha__item {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 16px;
+  padding: 13px 18px;
+  border-bottom: 1px solid #2c3a47;
+}
+
+.ficha__item:last-child {
+  border-bottom: none;
+}
+
+.ficha__rotulo {
+  font-weight: 600;
+  color: #97ce4c;
+}
+
+/* Rodapé */
+.rodape {
+  background-color: #0a0e12;
+  border-top: 1px solid #2c3a47;
+  color: #9aa7b4;
+  text-align: center;
+  padding: 25px 20px;
+  font-size: 14px;
+}
+
+/* Telas pequenas (celular): imagem em cima, informações embaixo */
+@media (max-width: 800px) {
+  .detalhes {
+    grid-template-columns: 1fr;
+  }
+
+  .detalhes__figura {
+    max-width: 320px;
+  }
+
+  .detalhes__nome {
+    font-size: 32px;
+  }
+
+  .ficha__item {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
