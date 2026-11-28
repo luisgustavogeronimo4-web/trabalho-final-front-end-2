@@ -1,66 +1,63 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8"> <!-- Codificação de caracteres UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividade em telas móveis -->
 
-  <title>Multiverso — Personagens de Rick and Morty</title>
+  <title>Multiverso — Personagens de Rick and Morty</title> <!-- Título exibido na aba do navegador -->
 
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"> <!-- Fontes externas Space Grotesk e Inter -->
+  <link rel="stylesheet" href="style.css"> <!-- Folha de estilos da página inicial -->
 
-  <script src="script.js" defer></script>
+  <script src="script.js" defer></script> <!-- Script da listagem carregado após o HTML -->
 </head>
 <body>
 
-  <header class="topo">
-    <h1 class="topo__titulo">Multiverso</h1>
-    <p class="topo__subtitulo">Catálogo de personagens de Rick and Morty</p>
+  <header class="topo"> <!-- Cabeçalho principal da aplicação -->
+    <h1 class="topo__titulo">Multiverso</h1> <!-- Título principal do catálogo -->
+    <p class="topo__subtitulo">Catálogo de personagens de Rick and Morty</p> <!-- Subtítulo descritivo -->
   </header>
 
-  <main class="principal">
+  <main class="principal"> <!-- Conteúdo principal da página -->
 
-    <section class="busca">
-      <h2 class="busca__titulo">Filtrar personagens</h2>
+    <section class="busca"> <!-- Seção de filtros e busca -->
+      <h2 class="busca__titulo">Filtrar personagens</h2> <!-- Subtítulo da seção de busca -->
 
-      <!-- Ao enviar, o formulario recarrega a pagina com os filtros na URL -->
+      <!-- Ao enviar, o formulário recarrega a página com os filtros na URL -->
+      <form id="formBusca" class="busca__form" action="index.html" method="get"> <!-- Formulário GET para envio de filtros -->
+        <label for="campoBusca" class="busca__rotulo">Nome</label> <!-- Rótulo do campo de nome -->
+        <input type="search" id="campoBusca" name="name" class="busca__campo" placeholder="Ex.: Rick, Morty, Summer"> <!-- Campo de busca por nome -->
 
-      <form id="formBusca" class="busca__form" action="index.html" method="get">
-        <label for="campoBusca" class="busca__rotulo">Nome</label>
-        <input type="search" id="campoBusca" name="name" class="busca__campo" placeholder="Ex.: Rick, Morty, Summer">
-
-        <label for="filtroStatus" class="busca__rotulo">Status</label>
-        <select id="filtroStatus" name="status" class="busca__select">
-          <option value="">Todos</option>
-          <option value="alive">Vivo</option>
-          <option value="dead">Morto</option>
-          <option value="unknown">Desconhecido</option>
+        <label for="filtroStatus" class="busca__rotulo">Status</label> <!-- Rótulo do seletor de status -->
+        <select id="filtroStatus" name="status" class="busca__select"> <!-- Seletor de filtro de status -->
+          <option value="">Todos</option> <!-- Opção sem filtro de status -->
+          <option value="alive">Vivo</option> <!-- Filtro para personagens vivos -->
+          <option value="dead">Morto</option> <!-- Filtro para personagens mortos -->
+          <option value="unknown">Desconhecido</option> <!-- Filtro para status desconhecido -->
         </select>
 
-        <button type="submit" class="botao">Buscar</button>
-        <a href="index.html" class="botao botao--secundario">Limpar</a>
+        <button type="submit" class="botao">Buscar</button> <!-- Botão que envia os filtros -->
+        <a href="index.html" class="botao botao--secundario">Limpar</a> <!-- Link que limpa os filtros recarregando a base -->
       </form>
     </section>
 
-    <section class="lista">
-      <h2 class="lista__titulo">Personagens</h2>
+    <section class="lista"> <!-- Seção de resultados da API -->
+      <h2 class="lista__titulo">Personagens</h2> <!-- Título da listagem -->
 
-      <p id="mensagem" class="mensagem">Carregando personagens...</p>
+      <p id="mensagem" class="mensagem">Carregando personagens...</p> <!-- Mensagem de status, contagem ou erro -->
 
-      <!-- Os cards é criado dinamicamente pelo script.js -->
-
-      <section id="listaPersonagens" class="grade"></section>
+      <!-- Os cards são criados dinamicamente pelo script.js -->
+      <section id="listaPersonagens" class="grade"></section> <!-- Grade onde entram os cards gerados no JS -->
 
       <!-- Os links de paginação também são criados pelo script.js -->
-       
-      <nav id="paginacao" class="paginacao"></nav>
+      <nav id="paginacao" class="paginacao"></nav> <!-- Navegação de páginas gerada no JS -->
     </section>
 
   </main>
 
-  <footer class="rodape">
-    <p>Dados fornecidos pela <a href="https://rickandmortyapi.com/documentation" target="_blank">The Rick and Morty API</a>.</p>
-    <p>Trabalho Final -- Front-End II — Unilavras</p>
+  <footer class="rodape"> <!-- Rodapé da página -->
+    <p>Dados fornecidos pela <a href="https://rickandmortyapi.com/documentation" target="_blank">The Rick and Morty API</a>.</p> <!-- Crédito da API externa -->
+    <p>Trabalho Final — Front-End II — Unilavras</p> <!-- Identificação do trabalho -->
   </footer>
 
 </body>

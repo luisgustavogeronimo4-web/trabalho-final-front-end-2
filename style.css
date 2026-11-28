@@ -1,246 +1,235 @@
-
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  margin: 0; /* Remove margens padrão do navegador */
+  padding: 0; /* Remove preenchimentos padrão do navegador */
+  box-sizing: border-box; /* Inclui borda e padding no cálculo de largura e altura */
 }
 
 body {
-  font-family: "Inter", Arial, sans-serif;
-  background-color: #0f1419;
-  color: #e8edf2;
-  line-height: 1.5;
+  font-family: "Inter", Arial, sans-serif; /* Define fonte padrão do corpo */
+  background-color: #0f1419; /* Cor de fundo escura principal */
+  color: #e8edf2; /* Cor clara do texto */
+  line-height: 1.5; /* Espaçamento entre linhas */
 
   /* Faz o rodapé ficar sempre no fim da tela */
-
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+  min-height: 100vh; /* Altura mínima da janela inteira */
+  display: flex; /* Ativa layout flexível vertical */
+  flex-direction: column; /* Organiza filhos em coluna */
 }
 
 a {
-  color: #97ce4c;
+  color: #97ce4c; /* Cor padrão para links */
 }
 
 /* Cabeçalho */
-
 .topo {
-  background: linear-gradient(160deg, #0b2a2f, #0f1419);
-  border-bottom: 1px solid #2c3a47;
-  padding: 45px 20px 35px;
-  text-align: center;
+  background: linear-gradient(160deg, #0b2a2f, #0f1419); /* Gradiente escuro no topo */
+  border-bottom: 1px solid #2c3a47; /* Linha divisória inferior */
+  padding: 45px 20px 35px; /* Espaçamento interno do cabeçalho */
+  text-align: center; /* Centraliza o conteúdo do cabeçalho */
 }
 
 .topo__titulo {
-  font-family: "Space Grotesk", Arial, sans-serif;
-  font-size: 52px;
-  color: #97ce4c;
-  text-shadow: 0 0 24px rgba(151, 206, 76, 0.45);
+  font-family: "Space Grotesk", Arial, sans-serif; /* Fonte de destaque do título */
+  font-size: 52px; /* Tamanho do título principal */
+  color: #97ce4c; /* Cor verde característica */
+  text-shadow: 0 0 24px rgba(151, 206, 76, 0.45); /* Brilho suave no texto */
 }
 
 .topo__subtitulo {
-  margin-top: 6px;
-  color: #9aa7b4;
+  margin-top: 6px; /* Espaço acima do subtítulo */
+  color: #9aa7b4; /* Cor secundária para subtítulo */
 }
 
 /* Conteúdo principal */
-
 .principal {
-  flex: 1;
-  width: 100%;
-  max-width: 1200px;
-  margin: 40px auto;
-  padding: 0 20px;
+  flex: 1; /* Ocupa o espaço restante para empurrar o rodapé para baixo */
+  width: 100%; /* Largura total disponível até o limite */
+  max-width: 1200px; /* Largura máxima centralizada */
+  margin: 40px auto; /* Margem vertical e centralização horizontal */
+  padding: 0 20px; /* Respiro lateral em telas menores */
 }
 
 /* Busca */
-
 .busca {
-  margin-bottom: 35px;
+  margin-bottom: 35px; /* Espaço abaixo da área de busca */
 }
 
 .busca__titulo,
 .lista__titulo {
-  font-family: "Space Grotesk", Arial, sans-serif;
-  font-size: 28px;
-  margin-bottom: 15px;
+  font-family: "Space Grotesk", Arial, sans-serif; /* Fonte dos títulos de seção */
+  font-size: 28px; /* Tamanho dos títulos de seção */
+  margin-bottom: 15px; /* Espaço abaixo dos títulos de seção */
 }
 
 .busca__form {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px;
+  display: flex; /* Alinha campos e botões em linha */
+  flex-wrap: wrap; /* Permite quebra de linha em telas estreitas */
+  align-items: center; /* Alinha itens verticalmente ao centro */
+  gap: 12px; /* Espaçamento entre elementos do formulário */
 }
 
 .busca__rotulo {
-  font-weight: 600;
-  color: #9aa7b4;
+  font-weight: 600; /* Destaque seminegrito nos rótulos */
+  color: #9aa7b4; /* Cor suave para os rótulos */
 }
 
 .busca__campo,
 .busca__select {
-  padding: 12px 15px;
-  border: 1px solid #2c3a47;
-  border-radius: 10px;
-  background-color: #1a222b;
-  color: #e8edf2;
-  font-family: inherit;
-  font-size: 16px;
+  padding: 12px 15px; /* Preenchimento interno dos campos */
+  border: 1px solid #2c3a47; /* Borda discreta */
+  border-radius: 10px; /* Cantos arredondados */
+  background-color: #1a222b; /* Fundo escuro dos campos */
+  color: #e8edf2; /* Cor do texto digitado/selecionado */
+  font-family: inherit; /* Herda família tipográfica */
+  font-size: 16px; /* Tamanho confortável de leitura */
 }
 
 .busca__campo {
-  flex: 1;
-  min-width: 200px;
+  flex: 1; /* Campo de busca expande no espaço disponível */
+  min-width: 200px; /* Largura mínima antes de quebrar linha */
 }
 
 /* Botões */
-
 .botao {
-  display: inline-block;
-  padding: 11px 18px;
-  border: 1px solid #97ce4c;
-  border-radius: 10px;
-  background-color: #97ce4c;
-  color: #0f1419;
-  font-family: inherit;
-  font-size: 16px;
-  font-weight: 600;
-  text-decoration: none;
-  cursor: pointer;
+  display: inline-block; /* Permite padding e alinhamento como bloco em linha */
+  padding: 11px 18px; /* Espaçamento interno do botão */
+  border: 1px solid #97ce4c; /* Borda verde */
+  border-radius: 10px; /* Cantos arredondados */
+  background-color: #97ce4c; /* Fundo verde principal */
+  color: #0f1419; /* Texto escuro para contraste */
+  font-family: inherit; /* Herda família tipográfica */
+  font-size: 16px; /* Tamanho da fonte do botão */
+  font-weight: 600; /* Peso seminegrito */
+  text-decoration: none; /* Remove sublinhado em links com estilo de botão */
+  cursor: pointer; /* Indica clicável ao passar o cursor */
 }
 
 .botao:hover {
-  background-color: #7bb032;
+  background-color: #7bb032; /* Escurece levemente o verde no hover */
 }
 
 .botao--secundario {
-  background-color: transparent;
-  color: #97ce4c;
+  background-color: transparent; /* Fundo transparente para botão secundário */
+  color: #97ce4c; /* Texto verde */
 }
 
 .botao--secundario:hover {
-  background-color: #97ce4c;
-  color: #0f1419;
+  background-color: #97ce4c; /* Preenche com verde no hover */
+  color: #0f1419; /* Troca texto para escuro no hover */
 }
 
 /* Mensagens (carregando, erro...) */
-
 .mensagem {
-  color: #9aa7b4;
-  margin-bottom: 20px;
+  color: #9aa7b4; /* Cor neutra para avisos e carregamento */
+  margin-bottom: 20px; /* Espaço abaixo da mensagem */
 }
 
 .mensagem--erro {
-  color: #ff6b6b;
-  font-weight: 600;
+  color: #ff6b6b; /* Cor vermelha para mensagens de erro */
+  font-weight: 600; /* Destaque no texto de erro */
 }
 
 /* Grade de cards */
-
 .grade {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-  gap: 22px;
+  display: grid; /* Organiza cards em grade responsiva */
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); /* Colunas adaptáveis de no mínimo 230px */
+  gap: 22px; /* Espaçamento entre linhas e colunas da grade */
 }
 
 .card {
-  display: flex;
-  flex-direction: column;
-  background-color: #1a222b;
-  border: 1px solid #2c3a47;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  display: flex; /* Organiza conteúdo do card em coluna */
+  flex-direction: column; /* Empilha figura e corpo verticalmente */
+  background-color: #1a222b; /* Fundo do card */
+  border: 1px solid #2c3a47; /* Borda do card */
+  border-radius: 12px; /* Cantos arredondados do card */
+  overflow: hidden; /* Corta partes que ultrapassam a borda arredondada */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); /* Sombra para profundidade */
 }
 
 .card:hover {
-  border-color: #97ce4c;
+  border-color: #97ce4c; /* Destaca borda ao passar o mouse */
 }
 
 .card__figura {
-  background-color: #232e39;
+  background-color: #232e39; /* Fundo de apoio enquanto a imagem carrega */
 }
 
 .card__imagem {
-  display: block;
-  width: 100%;
+  display: block; /* Remove espaço extra abaixo da imagem */
+  width: 100%; /* Imagem ocupa toda a largura do card */
 }
 
 .card__corpo {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  flex: 1;
-  padding: 16px 18px 20px;
+  display: flex; /* Organiza informações internas do card */
+  flex-direction: column; /* Empilha título, selo, local e botão */
+  gap: 6px; /* Espaçamento entre itens do corpo */
+  flex: 1; /* Faz o corpo preencher a altura restante do card */
+  padding: 16px 18px 20px; /* Espaçamento interno do corpo */
 }
 
 .card__nome {
-  font-family: "Space Grotesk", Arial, sans-serif;
-  font-size: 19px;
-  line-height: 1.25;
+  font-family: "Space Grotesk", Arial, sans-serif; /* Fonte do nome do personagem */
+  font-size: 19px; /* Tamanho do nome no card */
+  line-height: 1.25; /* Altura de linha compacta */
 }
 
 .card__local {
-  color: #9aa7b4;
-  font-size: 14px;
+  color: #9aa7b4; /* Cor secundária para localização */
+  font-size: 14px; /* Tamanho menor para informação complementar */
 }
 
 .card__botao {
-  margin-top: auto;
-  align-self: flex-start;
-  padding: 8px 16px;
-  font-size: 14px;
+  margin-top: auto; /* Empurra botão de detalhes para a base do card */
+  align-self: flex-start; /* Mantém botão alinhado à esquerda */
+  padding: 8px 16px; /* Espaçamento compacto do botão no card */
+  font-size: 14px; /* Tamanho da fonte no botão do card */
 }
 
 /* Selo de status: a cor muda conforme a classe (Alive, Dead ou unknown) */
-
 .selo {
-  font-size: 14px;
-  font-weight: 500;
+  font-size: 14px; /* Tamanho do texto de status/espécie */
+  font-weight: 500; /* Peso médio */
 }
 
 .selo--Alive {
-  color: #55cc44;
+  color: #55cc44; /* Verde para status Vivo */
 }
 
 .selo--Dead {
-  color: #ff6b6b;
+  color: #ff6b6b; /* Vermelho para status Morto */
 }
 
 .selo--unknown {
-  color: #9aa7b4;
+  color: #9aa7b4; /* Cinza para status Desconhecido */
 }
 
 /* Paginação */
-
 .paginacao {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 16px;
-  margin-top: 40px;
+  display: flex; /* Alinha controles de página horizontalmente */
+  justify-content: center; /* Centraliza paginação na tela */
+  align-items: center; /* Alinha verticalmente botões e indicador */
+  gap: 16px; /* Espaço entre itens da paginação */
+  margin-top: 40px; /* Distância em relação à grade */
 }
 
 .paginacao__indicador {
-  color: #9aa7b4;
-  font-weight: 600;
+  color: #9aa7b4; /* Cor do contador de página */
+  font-weight: 600; /* Destaque no indicador de página */
 }
 
 /* Rodapé */
 .rodape {
-  background-color: #0a0e12;
-  border-top: 1px solid #2c3a47;
-  color: #9aa7b4;
-  text-align: center;
-  padding: 25px 20px;
-  font-size: 14px;
+  background-color: #0a0e12; /* Fundo mais escuro para o rodapé */
+  border-top: 1px solid #2c3a47; /* Linha superior de separação */
+  color: #9aa7b4; /* Cor do texto do rodapé */
+  text-align: center; /* Centraliza textos do rodapé */
+  padding: 25px 20px; /* Espaçamento interno do rodapé */
+  font-size: 14px; /* Tamanho da fonte do rodapé */
 }
 
 /* (celular) */
-
 @media (max-width: 600px) {
   .topo__titulo {
-    font-size: 38px;
+    font-size: 38px; /* Reduz título em telas pequenas */
   }
 }

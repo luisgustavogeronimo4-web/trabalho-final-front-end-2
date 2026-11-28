@@ -1,198 +1,191 @@
-
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  margin: 0; /* Remove margens padrão do navegador */
+  padding: 0; /* Remove preenchimentos padrão do navegador */
+  box-sizing: border-box; /* Inclui borda e padding no cálculo de largura e altura */
 }
 
 body {
-  font-family: "Inter", Arial, sans-serif;
-  background-color: #0f1419;
-  color: #e8edf2;
-  line-height: 1.5;
+  font-family: "Inter", Arial, sans-serif; /* Define fonte padrão da página */
+  background-color: #0f1419; /* Cor de fundo escura principal */
+  color: #e8edf2; /* Cor clara do texto */
+  line-height: 1.5; /* Espaçamento entre linhas */
 
   /* Faz o rodapé ficar sempre no fim da tela */
-
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+  min-height: 100vh; /* Altura mínima da janela inteira */
+  display: flex; /* Ativa layout flexível vertical */
+  flex-direction: column; /* Empilha cabeçalho, conteúdo e rodapé */
 }
 
 a {
-  color: #97ce4c;
+  color: #97ce4c; /* Cor padrão para links */
 }
 
 /* Cabeçalho */
-
 .topo {
-  background: linear-gradient(160deg, #0b2a2f, #0f1419);
-  border-bottom: 1px solid #2c3a47;
-  padding: 16px 20px;
+  background: linear-gradient(160deg, #0b2a2f, #0f1419); /* Gradiente escuro no topo */
+  border-bottom: 1px solid #2c3a47; /* Linha divisória inferior */
+  padding: 16px 20px; /* Espaçamento interno do cabeçalho */
 }
 
 .topo__nav {
-  max-width: 1200px;
-  margin: 0 auto;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 16px;
+  max-width: 1200px; /* Largura máxima alinhada ao conteúdo */
+  margin: 0 auto; /* Centraliza barra de navegação */
+  display: flex; /* Distribui itens em linha */
+  justify-content: space-between; /* Separa botão voltar e marca nas extremidades */
+  align-items: center; /* Alinha verticalmente ao centro */
+  flex-wrap: wrap; /* Permite quebra em telas menores */
+  gap: 16px; /* Espaço entre itens da navegação */
 }
 
 .topo__marca {
-  font-family: "Space Grotesk", Arial, sans-serif;
-  font-size: 24px;
-  font-weight: 700;
-  color: #97ce4c;
-  text-shadow: 0 0 18px rgba(151, 206, 76, 0.45);
+  font-family: "Space Grotesk", Arial, sans-serif; /* Fonte da marca */
+  font-size: 24px; /* Tamanho do nome da marca */
+  font-weight: 700; /* Peso negrito */
+  color: #97ce4c; /* Cor verde característica */
+  text-shadow: 0 0 18px rgba(151, 206, 76, 0.45); /* Brilho suave no texto */
 }
 
 /* Botões */
-
 .botao {
-  display: inline-block;
-  padding: 11px 18px;
-  border: 1px solid #97ce4c;
-  border-radius: 10px;
-  background-color: #97ce4c;
-  color: #0f1419;
-  font-weight: 600;
-  text-decoration: none;
+  display: inline-block; /* Permite padding e alinhamento como bloco em linha */
+  padding: 11px 18px; /* Espaçamento interno do botão */
+  border: 1px solid #97ce4c; /* Borda verde */
+  border-radius: 10px; /* Cantos arredondados */
+  background-color: #97ce4c; /* Fundo verde principal */
+  color: #0f1419; /* Texto escuro para contraste */
+  font-weight: 600; /* Peso seminegrito */
+  text-decoration: none; /* Remove sublinhado */
+}
+
+.botao:hover {
+  background-color: #7bb032; /* Escurece levemente no hover */
 }
 
 .botao--secundario {
-  background-color: transparent;
-  color: #97ce4c;
+  background-color: transparent; /* Fundo transparente para botão secundário */
+  color: #97ce4c; /* Texto verde */
 }
 
 .botao--secundario:hover {
-  background-color: #97ce4c;
-  color: #0f1419;
+  background-color: #97ce4c; /* Preenche com verde no hover */
+  color: #0f1419; /* Troca texto para escuro no hover */
 }
 
 /* Conteúdo principal */
-
 .principal {
-  flex: 1;
-  width: 100%;
-  max-width: 1200px;
-  margin: 40px auto;
-  padding: 0 20px;
+  flex: 1; /* Ocupa espaço restante para manter rodapé na base */
+  width: 100%; /* Largura total até o limite máximo */
+  max-width: 1200px; /* Largura máxima centralizada */
+  margin: 40px auto; /* Margem superior/inferior e centralização */
+  padding: 0 20px; /* Respiro lateral */
 }
 
 /* Mensagens (carregando, erro...) */
-
 .mensagem {
-  color: #9aa7b4;
-  margin-bottom: 20px;
+  color: #9aa7b4; /* Cor neutra para avisos e carregamento */
+  margin-bottom: 20px; /* Espaço abaixo da mensagem */
 }
 
 .mensagem--erro {
-  color: #ff6b6b;
-  font-weight: 600;
+  color: #ff6b6b; /* Cor vermelha para mensagens de erro */
+  font-weight: 600; /* Destaque no texto de erro */
 }
 
 /* Layout dos detalhes: imagem à esquerda, informações à direita */
-
 .detalhes {
-  display: grid;
-  grid-template-columns: 340px 1fr;
-  gap: 40px;
-  align-items: start;
+  display: grid; /* Organiza imagem e informações em grade */
+  grid-template-columns: 340px 1fr; /* Coluna fixa para imagem e restante para ficha */
+  gap: 40px; /* Espaço entre coluna da imagem e informações */
+  align-items: start; /* Alinha topo das colunas */
 }
 
 .detalhes__imagem {
-  display: block;
-  width: 100%;
-  border: 3px solid #97ce4c;
-  border-radius: 12px;
-  box-shadow: 0 0 40px rgba(151, 206, 76, 0.25);
+  display: block; /* Remove espaço extra abaixo da imagem */
+  width: 100%; /* Ocupa largura do contêiner */
+  border: 3px solid #97ce4c; /* Borda verde destacada */
+  border-radius: 12px; /* Cantos arredondados */
+  box-shadow: 0 0 40px rgba(151, 206, 76, 0.25); /* Glow suave ao redor da imagem */
 }
 
 .detalhes__nome {
-  font-family: "Space Grotesk", Arial, sans-serif;
-  font-size: 42px;
-  line-height: 1.1;
+  font-family: "Space Grotesk", Arial, sans-serif; /* Fonte do nome do personagem */
+  font-size: 42px; /* Tamanho grande para título principal */
+  line-height: 1.1; /* Altura de linha ajustada para título grande */
 }
 
 /* Selo de status */
-
 .selo {
-  font-weight: 500;
+  font-weight: 500; /* Peso médio do texto de status */
 }
 
 .selo--grande {
-  margin-top: 8px;
-  margin-bottom: 25px;
-  font-size: 18px;
+  margin-top: 8px; /* Espaço acima do selo */
+  margin-bottom: 25px; /* Espaço abaixo antes da ficha */
+  font-size: 18px; /* Tamanho ampliado na tela de detalhes */
 }
 
 .selo--Alive {
-  color: #55cc44;
+  color: #55cc44; /* Verde para status Vivo */
 }
 
 .selo--Dead {
-  color: #ff6b6b;
+  color: #ff6b6b; /* Vermelho para status Morto */
 }
 
 .selo--unknown {
-  color: #9aa7b4;
+  color: #9aa7b4; /* Cinza para status Desconhecido */
 }
 
 /* Ficha com os dados */
-
 .ficha {
-  background-color: #1a222b;
-  border: 1px solid #2c3a47;
-  border-radius: 12px;
+  background-color: #1a222b; /* Fundo escuro da ficha */
+  border: 1px solid #2c3a47; /* Borda da ficha */
+  border-radius: 12px; /* Cantos arredondados */
 }
 
 .ficha__item {
-  display: grid;
-  grid-template-columns: 170px 1fr;
-  gap: 16px;
-  padding: 13px 18px;
-  border-bottom: 1px solid #2c3a47;
+  display: grid; /* Distribui rótulo e valor em grade */
+  grid-template-columns: 170px 1fr; /* Coluna fixa para rótulo e flexível para valor */
+  gap: 16px; /* Espaço entre rótulo e valor */
+  padding: 13px 18px; /* Espaçamento interno de cada linha */
+  border-bottom: 1px solid #2c3a47; /* Linha separadora entre campos */
 }
 
 .ficha__item:last-child {
-  border-bottom: none;
+  border-bottom: none; /* Remove borda inferior da última linha */
 }
 
 .ficha__rotulo {
-  font-weight: 600;
-  color: #97ce4c;
+  font-weight: 600; /* Destaque no nome do campo */
+  color: #97ce4c; /* Cor verde para rótulos */
 }
 
 /* Rodapé */
-
 .rodape {
-  background-color: #0a0e12;
-  border-top: 1px solid #2c3a47;
-  color: #9aa7b4;
-  text-align: center;
-  padding: 25px 20px;
-  font-size: 14px;
+  background-color: #0a0e12; /* Fundo escuro do rodapé */
+  border-top: 1px solid #2c3a47; /* Linha superior de divisão */
+  color: #9aa7b4; /* Cor secundária do texto */
+  text-align: center; /* Centraliza informações do rodapé */
+  padding: 25px 20px; /* Espaçamento interno */
+  font-size: 14px; /* Tamanho da fonte */
 }
 
-/* (celular)*/
-
+/* (celular) */
 @media (max-width: 800px) {
   .detalhes {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr; /* Empilha imagem e ficha em coluna única */
   }
 
   .detalhes__figura {
-    max-width: 320px;
+    max-width: 320px; /* Limita largura da imagem em telas menores */
   }
 
   .detalhes__nome {
-    font-size: 32px;
+    font-size: 32px; /* Ajusta tamanho do título em telas menores */
   }
 
   .ficha__item {
-    grid-template-columns: 1fr;
-    gap: 2px;
+    grid-template-columns: 1fr; /* Empilha rótulo e valor em cada linha */
+    gap: 2px; /* Reduz espaço entre rótulo e valor */
   }
 }

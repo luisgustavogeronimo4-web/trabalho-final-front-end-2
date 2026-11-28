@@ -1,38 +1,37 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8"> <!-- Codificação de caracteres UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividade em telas móveis -->
 
-  <title>Detalhes do personagem — Multiverso</title>
+  <title>Detalhes do personagem — Multiverso</title> <!-- Título da página de detalhes -->
 
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styleInfo.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"> <!-- Fontes externas Space Grotesk e Inter -->
+  <link rel="stylesheet" href="styleInfo.css"> <!-- Folha de estilos da página de detalhes -->
 
-  <script src="scriptInfo.js" defer></script>
+  <script src="scriptInfo.js" defer></script> <!-- Script dos detalhes carregado após o HTML -->
 </head>
 <body>
 
-  <header class="topo">
-    <nav class="topo__nav">
-      <a id="linkVoltar" class="botao botao--secundario" href="../index.html">← Voltar para a listagem</a>
-      <span class="topo__marca">Multiverso</span>
+  <header class="topo"> <!-- Cabeçalho da página de detalhes -->
+    <nav class="topo__nav"> <!-- Barra de navegação superior -->
+      <a id="linkVoltar" class="botao botao--secundario" href="../index.html">← Voltar para a listagem</a> <!-- Link de retorno preenchido dinamicamente pelo JS -->
+      <span class="topo__marca">Multiverso</span> <!-- Nome do projeto no cabeçalho -->
     </nav>
   </header>
 
-  <main class="principal">
+  <main class="principal"> <!-- Conteúdo principal da rota de detalhes -->
 
-    <p id="mensagem" class="mensagem">Carregando personagem...</p>
+    <p id="mensagem" class="mensagem">Carregando personagem...</p> <!-- Mensagem de carregamento, validação ou erro -->
 
-    <!-- O conteudo do personagem é criado dinamicamente pelo scriptInfo.js -->
-     
-    <article id="detalhes" class="detalhes"></article>
+    <!-- O conteúdo do personagem é criado dinamicamente pelo scriptInfo.js -->
+    <article id="detalhes" class="detalhes"></article> <!-- Contêiner onde entra a ficha completa -->
 
   </main>
 
-  <footer class="rodape">
-    <p>Dados fornecidos pela <a href="https://rickandmortyapi.com/documentation" target="_blank">The Rick and Morty API</a>.</p>
-    <p>Trabalho Final — Front-End II — Unilavras</p>
+  <footer class="rodape"> <!-- Rodapé da página -->
+    <p>Dados fornecidos pela <a href="https://rickandmortyapi.com/documentation" target="_blank">The Rick and Morty API</a>.</p> <!-- Crédito da API externa -->
+    <p>Trabalho Final — Front-End II — Unilavras</p> <!-- Identificação do trabalho -->
   </footer>
 
 </body>
